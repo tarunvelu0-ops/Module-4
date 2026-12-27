@@ -1,0 +1,5 @@
+The sun rises in the east.
+A bird is flying in the sky.
+There is a small house on the hill.
+Python is easy to learn.
+Every day brings a new opportunity.
